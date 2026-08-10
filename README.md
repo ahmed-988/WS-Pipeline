@@ -4,9 +4,9 @@
 
 This project demonstrates an end-to-end CI/CD pipeline for building, containerizing, testing, and deploying a Java Web Application using GitHub, Jenkins, Maven, Docker, and Kubernetes.
 
----
+## 🔄 Project Workflow
 
-🔄 Project Workflow
+```text
                     👨‍💻 Source Code
                          │
                          ▼
@@ -37,8 +37,8 @@ This project demonstrates an end-to-end CI/CD pipeline for building, containeriz
               │
               ▼
          ⚡ Memcached
+```
 
----
 
 ## 🐙 GitHub
 
