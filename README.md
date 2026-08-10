@@ -1,4 +1,4 @@
-# 🚀 Java App CI/CD with Jenkins, Docker & Kubernetes
+# 🚀 CI/CD Pipeline Automation using Jenkins, Docker, Kubernetes
 
 ## Overview
 
