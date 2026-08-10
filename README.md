@@ -6,21 +6,37 @@ This project demonstrates an end-to-end CI/CD pipeline for building, containeriz
 
 ---
 
-## 🔄 Project Workflow
-
-```text
-👨‍💻 Source Code
-      ↓
-🐙 GitHub
-      ↓
-🔧 Jenkins
-      ↓
-📦 Maven Build
-      ↓
-🐳 Docker Build & Test
-      ↓
-☸️ Kubernetes Deploy
-```
+🔄 Project Workflow
+                    👨‍💻 Source Code
+                         │
+                         ▼
+                    🐙 GitHub
+                         │
+                         ▼
+                    🔧 Jenkins
+                         │
+              ┌──────────┴──────────┐
+              ▼                     ▼
+        📦 Maven Build        🐳 Docker Build
+              │                     │
+              ▼                     ▼
+          WAR File             Docker Image
+                                    │
+                                    ▼
+                              🧪 Container Test
+                                    │
+                                    ▼
+                              🗑️ Remove Container
+                                    │
+                                    ▼
+                             ☸️ Kubernetes
+                                    │
+              ┌─────────────┬───────┴────────┐
+              ▼             ▼                ▼
+          🚀 App          🐬 MySQL       🐇 RabbitMQ
+              │
+              ▼
+         ⚡ Memcached
 
 ---
 
